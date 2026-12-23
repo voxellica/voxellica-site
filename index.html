@@ -1,32 +1,560 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Voxellica | Independent Game Studio</title>
-  <meta name="description" content="Voxellica is an independent game studio developing Roblox games and servers, indie games, and mods for a wide range of games.">
-  <meta name="theme-color" content="#101010">
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" href="/favicon.png" type="image/png" sizes="64x64">
-  <link rel="apple-touch-icon" href="/logo.png">
-  <link rel="canonical" href="https://voxellica.dev/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Voxellica">
-  <meta property="og:title" content="Voxellica | Independent Game Studio">
-  <meta property="og:description" content="Voxellica is an independent game studio developing Roblox games and servers, indie games, and mods for a wide range of games.">
-  <meta property="og:url" content="https://voxellica.dev/">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:image" content="https://voxellica.dev/og-image.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Voxellica logo: a feather between code brackets, and the title Voxellica, Independent game studio.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Voxellica | Independent Game Studio">
-  <meta name="twitter:description" content="Voxellica is an independent game studio developing Roblox games and servers, indie games, and mods for a wide range of games.">
-  <meta name="twitter:image" content="https://voxellica.dev/og-image.png">
-  <meta name="twitter:image:alt" content="Voxellica, Independent game studio">
-  <style>html{background:#101010}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voxellica · Independent Game Studio</title>
+<meta name="description" content="Independent game studio building Roblox games and servers, indie games, and game mods.">
+<meta property="og:title" content="Voxellica · Independent Game Studio">
+<meta property="og:description" content="Independent game studio building Roblox games and servers, indie games, and game mods.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Voxellica">
+<meta property="og:url" content="https://voxellica.dev/">
+<meta property="og:image" content="https://voxellica.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://voxellica.dev/">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="zh-CN" href="zh.html">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="icon" href="favicon.png" type="image/png"><link rel="alternate icon" href="favicon.ico">
+<link rel="preload" href="asset-geist.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('voxellica-theme')||''}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+<script defer src="main.js"></script>
+<script defer src="beacon.js"></script>
+<script defer src="turntable.js"></script>
 </head>
-<body></body>
-</html>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+ <div class="wrap header-inner">
+ <a href="#home" class="brand" aria-label="Voxellica"><img src="logo.png" alt="" width="30" height="30">Voxellica</a>
+ <nav id="links" aria-label="Main"><a href="#projects">Projects</a><a href="#notes">Dev notes</a><a href="#about">About</a></nav>
+ <div class="tools">
+ <div class="locale"><a lang="zh-CN" href="zh.html" aria-label="切换到中文"><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-world"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M3.6 9h16.8" />
+  <path d="M3.6 15h16.8" />
+  <path d="M11.5 3a17 17 0 0 0 0 18" />
+  <path d="M12.5 3a17 17 0 0 1 0 18" />
+</svg>中文</a></div>
+ <button id="theme" aria-label="Dark mode"><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-moon"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008" />
+</svg><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-sun"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7" />
+</svg></button>
+ <button id="menu" aria-expanded="false" aria-controls="links" aria-label="Menu"><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-menu"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M4 8l16 0" />
+  <path d="M4 16l16 0" />
+</svg><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-x"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M18 6l-12 12" />
+  <path d="M6 6l12 12" />
+</svg></button>
+ </div>
+ </div>
+</header>
+<main id="main">
+<section id="home">
+ <div class="wrap hero">
+ <div class="intro">
+ <h1>Voxellica</h1>
+ <p>Independent game studio building Roblox games and servers, indie games, and game mods.</p>
+ <div class="actions"><a class="primary" href="#projects">Explore projects<svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-down"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M12 5l0 14" />
+  <path d="M18 13l-6 6" />
+  <path d="M6 13l6 6" />
+</svg></a></div>
+ </div>
+ <div class="stage">
+ <div id="beacon" role="group" tabindex="0" aria-label="Lighthouse island. Drag or use arrow keys to rotate." data-day="Lighthouse island. Drag or use arrow keys to rotate." data-night="Lighthouse island. Drag or use arrow keys to rotate. Tap to toggle the light.">
+ <img src="asset-beacon-0b.webp" alt="" draggable="false">
+ <canvas aria-hidden="true"></canvas>
+ <button hidden aria-pressed="false" aria-label="Beacon light"><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-bulb"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M3 12h1m8 -9v1m8 8h1m-15.4 -6.4l.7 .7m12.1 -.7l-.7 .7" />
+  <path d="M9 16a5 5 0 1 1 6 0a3.5 3.5 0 0 0 -1 3a2 2 0 0 1 -4 0a3.5 3.5 0 0 0 -1 -3" />
+  <path d="M9.7 17l4.6 0" />
+</svg><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-bulb-off"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M3 12h1m8 -9v1m8 8h1m-15.4 -6.4l.7 .7m12.1 -.7l-.7 .7" />
+  <path d="M11.089 7.083a5 5 0 0 1 5.826 5.84m-1.378 2.611a5.012 5.012 0 0 1 -.537 .466a3.5 3.5 0 0 0 -1 3a2 2 0 1 1 -4 0a3.5 3.5 0 0 0 -1 -3a5 5 0 0 1 -.528 -7.544" />
+  <path d="M9.7 17h4.6" />
+  <path d="M3 3l18 18" />
+</svg></button>
+ </div>
+ </div>
+ </div>
+</section>
+<section class="wrap section" id="projects">
+ <div class="section-head"><h2>Projects</h2><div class="filter" role="group" aria-label="Filter projects">
+ <button aria-pressed="true">All</button><button aria-pressed="false">In development</button><button aria-pressed="false">Plugins</button></div></div>
+ <div class="projects"><a href="#coast" class="project" data-group="1" aria-haspopup="dialog">
+ <div class="cover"><img src="asset-coast.webp" width="1560" height="714" alt="KRM-P in-game harbor with a red and white beacon and industrial buildings across the water"></div>
+ <div class="line"><h3>KRM-P</h3><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-up-right"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M17 7l-10 10" />
+  <path d="M8 7l9 0l0 9" />
+</svg></div>
+ <p>A multiplayer roleplaying game set on the coast of New Zealand after a nuclear war.</p><div class="project-meta">In development · <time datetime="PT2M">2 min read</time></div></a><a href="#meter" class="project" data-group="2" aria-haspopup="dialog">
+ <div class="cover"><img src="asset-meter.webp" width="1120" height="630" alt="Scene Meter concept art"></div>
+ <div class="line"><h3>Scene Meter</h3><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-up-right"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M17 7l-10 10" />
+  <path d="M8 7l9 0l0 9" />
+</svg></div>
+ <p>A Roblox Studio plugin for reviewing part counts, shadows and collision settings.</p><div class="project-meta">Prototype · <time datetime="PT1M">1 min read</time></div></a><a href="#night" class="project" data-group="1" aria-haspopup="dialog">
+ <div class="cover"><img src="asset-night.webp" width="1120" height="630" alt="NightDrive in-engine test track"></div>
+ <div class="line"><h3>NightDrive</h3><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-up-right"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M17 7l-10 10" />
+  <path d="M8 7l9 0l0 9" />
+</svg></div>
+ <p>A single-player driving prototype featuring a classic American coupe.</p><div class="project-meta">In development · <time datetime="PT1M">1 min read</time></div></a></div>
+</section>
+<section class="wrap section" id="notes">
+ <h2>Dev notes</h2>
+ <a href="#port" class="note" aria-haspopup="dialog"><span>Environment</span><h3>KRM-P updates to Tuborg Havn</h3><time datetime="PT1M">1 min read</time><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-up-right"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M17 7l-10 10" />
+  <path d="M8 7l9 0l0 9" />
+</svg></a><a href="#drive" class="note" aria-haspopup="dialog"><span>Physics</span><h3>NightDrive rollover tests on a single-sided ramp</h3><time datetime="PT1M">1 min read</time><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-up-right"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M17 7l-10 10" />
+  <path d="M8 7l9 0l0 9" />
+</svg></a>
+</section>
+<section class="wrap section about" id="about">
+ <h2>About the studio</h2>
+ <div><p>Voxellica is an independent game studio exploring immersive worlds, gameplay systems and developer tools. We build Roblox experiences, standalone games and mods with an emphasis on thoughtful design and performance.</p><p class="contact"><a href="mailto:hello@voxellica.dev">hello@voxellica.dev</a> · <a href="https://github.com/voxellica" rel="noopener noreferrer">GitHub</a></p></div>
+</section>
+</main>
+<footer class="wrap"><a href="#home" class="brand" aria-label="Voxellica"><img src="logo.png" alt="" width="30" height="30">Voxellica</a><small>© 2026 Voxellica</small><button data-privacy>Privacy</button>
+<a class="back" href="#home" aria-label="Back to top"><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-up"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M12 5l0 14" />
+  <path d="M18 11l-6 -6" />
+  <path d="M6 11l6 -6" />
+</svg></a></footer>
+<dialog data-page="coast" aria-labelledby="title-coast"><article>
+<header class="bar"><span>Roblox Studio · In development · <time datetime="PT2M">2 min read</time></span><button data-close aria-label="Close"><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-x"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M18 6l-12 12" />
+  <path d="M6 6l12 12" />
+</svg></button></header>
+<div class="body"><h2 id="title-coast">KRM-P</h2>
+<p class="lead">KRM-P is a multiplayer roleplaying game in development at Voxellica for Roblox. Set in New Zealand after a nuclear war, the game follows a coastal community that depends on a single nuclear power plant.</p>
+<p>In the game’s alternate history, the Cuban Missile Crisis of 1962 escalated into a third world war. The nuclear conflict between the United States and the Soviet Union spread across the globe. Survivors from around the world settled near a working nuclear power plant on the coast of New Zealand.</p>
+<figure class="scene">
+    <img src="asset-sound.webp" loading="lazy" decoding="async" width="1760" height="837" alt="A white farmhouse at the edge of the fields, with two pale industrial buildings across the water">
+    <figcaption>The power plant seen from farmland on the outskirts of the settlement</figcaption>
+  </figure>
+<h3>Life and work in the settlement</h3>
+<p>Residential districts, farmland and industrial sites occupy both shores of the strait. Coastal roads connect the neighborhoods and a freight railway serves the plant. The plant supplies electricity to both shores.</p>
+<p>Under the current design, players will be able to work at the plant, take other jobs in town or explore both shores independently. Plans also include an economic simulation and conflicts between rival factions.</p>
+<figure class="scene">
+    <img src="asset-harbor.webp" loading="lazy" decoding="async" width="1760" height="904" alt="Houses, streets and sailboats along the waterfront">
+    <figcaption>The waterfront residential district and marina</figcaption>
+  </figure>
+<h3>World and art direction</h3>
+<p>KRM-P uses a low-poly visual style. To reflect the varied origins of the settlement’s population, Voxellica drew on buildings and vehicles from several countries and regions, with references spanning the 1960s through the 1980s.</p>
+<p>The industrial harbor is based on Tuborg Havn in Denmark. The plant’s exterior draws on the Barsebäck nuclear power station in Sweden. Its twin main buildings form a prominent landmark visible from the fields, roads and harbor across the strait.</p>
+<figure class="scene">
+    <img src="asset-panorama.webp" loading="lazy" decoding="async" width="1760" height="807" alt="The power plant, surrounding farmland and the industrial harbor across the strait">
+    <figcaption>Aerial view of the plant and surrounding coastline</figcaption>
+  </figure>
+<h3>Plant interiors</h3>
+<p>The plant has a fictional interior layout. Historical photographs of Soviet-era RBMK units in service informed the design of the central hall. Voxellica used these photographs to refine the appearance and placement of the refueling machine, overhead crane, floor panels and elevated maintenance walkways.</p>
+<figure class="scene">
+    <img src="asset-hall.webp" loading="lazy" decoding="async" width="1760" height="863" alt="Refueling machine, floor panels and maintenance walkways inside the central hall">
+    <figcaption>Refueling machine and maintenance walkways in the central hall</figcaption>
+  </figure>
+<h3>Development status</h3>
+<p>Voxellica is refining the map on both shores, with work focused on access routes through the harbor, plant interiors and rendering performance. A recent harbor update added ten directional signs and revised collision boundaries and shadow settings for dockside structures.</p>
+<p>All images show the development build in Roblox Studio. The job, economy and faction systems remain in the planning stage.</p>
+<a class="plain" href="#port">Read the harbor notes<svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-right"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M5 12l14 0" />
+  <path d="M13 18l6 -6" />
+  <path d="M13 6l6 6" />
+</svg></a></div></article></dialog>
+<dialog data-page="meter" aria-labelledby="title-meter"><article>
+<header class="bar"><span>Roblox Studio · Prototype · <time datetime="PT1M">1 min read</time></span><button data-close aria-label="Close"><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-x"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M18 6l-12 12" />
+  <path d="M6 6l12 12" />
+</svg></button></header>
+<div class="body"><h2 id="title-meter">Scene Meter</h2>
+<p class="lead">Scene Meter is a Roblox Studio plugin developed by Voxellica. It lets developers compare part counts, shadow settings and collision settings before and after changes to a model.</p>
+<p>The plugin grew out of work on Tuborg Havn in KRM-P. The buildings, ferry and dock facilities span several models. Voxellica brought the counts for those models into a single report to track the effects of each revision.</p>
+<h3>What the plugin counts</h3>
+<p>Scene Meter counts parts in the selection and all its descendants, excluding terrain. Selecting a model and an individual part within it counts that part only once.</p>
+<p>The report lists the total number of parts, followed by counts for parts that cast shadows, parts with collision enabled and mesh parts. These categories overlap. A mesh part with shadows and collision enabled contributes to all three counts.</p>
+
+<aside>The prototype has passed tests with simulated selections. The toolbar interface still awaits verification in Roblox Studio. The report covers model settings only and does not measure frame rate.</aside>
+</div></article></dialog>
+<dialog data-page="night" aria-labelledby="title-night"><article>
+<header class="bar"><span>Roblox Studio · In development · <time datetime="PT1M">1 min read</time></span><button data-close aria-label="Close"><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-x"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M18 6l-12 12" />
+  <path d="M6 6l12 12" />
+</svg></button></header>
+<div class="body"><h2 id="title-night">NightDrive</h2>
+<p class="lead">NightDrive is a single-player driving prototype in development at Voxellica for Roblox. The studio uses a 1966 Chevrolet Caprice Custom Coupe to study vehicle handling during high-speed turns, slides and landings.</p>
+<figure class="angles">
+ <div id="turntable" role="slider" tabindex="0" aria-label="1966 Chevrolet Caprice. Drag or use the arrow keys to rotate" aria-valuemin="0" aria-valuemax="355" aria-valuenow="0">
+ <img width="1536" height="960" alt="Deep blue 1966 Chevrolet Caprice with a light hardtop" data-src="asset-car-0.webp" draggable="false">
+ <span><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-rotate-360"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M12 16h4v4" />
+  <path d="M19.458 11.042c.86 -2.366 .722 -4.58 -.6 -5.9c-2.272 -2.274 -7.185 -1.045 -10.973 2.743c-3.788 3.788 -5.017 8.701 -2.744 10.974c2.227 2.226 6.987 1.093 10.74 -2.515" />
+</svg>Drag to rotate</span>
+ </div>
+ <img hidden src="asset-night.webp" loading="lazy" alt="Front three-quarter view of the blue Caprice">
+ <img src="asset-tail.webp" loading="lazy" hidden alt="Caprice rear view and taillights">
+ <figcaption><span>Car viewer</span><button aria-pressed="true">360°</button><button aria-pressed="false">Front</button><button aria-pressed="false">Rear</button></figcaption>
+</figure>
+<h3>Test track layout</h3>
+<p>The test track has six starting positions, each with a different combination of surfaces and obstacles. A dry straight allows for high-speed steering and handbrake tests. Water crossings of varying depths reveal changes in direction, while a ramp under one side of the car isolates the effects of uneven wheel support.</p>
+<h3>Handling and cockpit view</h3>
+<p>In early tests, releasing the handbrake during a high-speed slide could cause the car to tilt abruptly. Voxellica revised the tire model so the rear tires now regain grip gradually after release, at a rate that depends on speed and lateral slip.</p>
+<p>The cockpit camera responds to gear changes, jumps and landings. The driver’s arm movements follow steering, shifting and handbrake inputs. Water droplets on the windshield, the wipers and the gear indicator provide additional cues from the driver’s seat.</p>
+<p>NightDrive is undergoing local testing and has not been released publicly.</p>
+<a class="plain" href="#drive">View ramp test results<svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-right"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M5 12l14 0" />
+  <path d="M13 18l6 -6" />
+  <path d="M13 6l6 6" />
+</svg></a></div></article></dialog>
+<dialog data-page="port" aria-labelledby="title-port"><article>
+<header class="bar"><span>Environment · <time datetime="PT1M">1 min read</time></span><button data-close aria-label="Close"><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-x"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M18 6l-12 12" />
+  <path d="M6 6l12 12" />
+</svg></button></header>
+<div class="body"><h2 id="title-port">KRM-P updates to Tuborg Havn</h2>
+<p class="lead">Voxellica revised ferry access and freight yard entrances at Tuborg Havn in KRM-P and added ten directional signs. The number of parts configured to cast shadows in the harbor fell by 83.4%, from 3,609 to 599.</p>
+<h3>Ferry terminal and freight yard</h3>
+<p>The covered passenger walkway now connects directly to the ferry’s side entrance. Voxellica repaired the stern ramp, added signs for ticket sales, ticket checks and waiting areas, and installed nine climbable ladders along the north quay and southern breakwater.</p>
+<p>All eight entrances along Strandvejen now connect to the road. Voxellica shortened a planting strip near one gate and reduced the number of cargo containers from 36 to 34 to make room for loading operations.</p>
+<h3>Changes to the harbor models</h3>
+<p>The main buildings and ferry hull retain their shadows. Voxellica disabled shadows on smaller details and reduced the canvas size of the signs. The estimated total pixel count across all sign canvases fell by 45%.</p>
+<table><tr><th scope="col">Metric</th><th scope="col">Before</th><th scope="col">After</th></tr><tr><th scope="row">Signs</th><td>12</td><td>22</td></tr><tr><th scope="row">Parts</th><td>5,265</td><td>5,036</td></tr><tr><th scope="row">Shadow casters</th><td>3,609</td><td>599</td></tr><tr><th scope="row">Collidable parts</th><td>749</td><td>546</td></tr></table>
+<p>Both counts cover the same group of harbor models and exclude distant scenery generated separately on the client. The figures describe changes to the models and their properties. Frame rates and camera motion on mobile devices still require testing on physical hardware.</p>
+<a class="plain" href="#coast">View KRM-P<svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-right"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M5 12l14 0" />
+  <path d="M13 18l6 -6" />
+  <path d="M13 6l6 6" />
+</svg></a></div></article></dialog>
+<dialog data-page="drive" aria-labelledby="title-drive"><article>
+<header class="bar"><span>NightDrive · Roblox · <time datetime="PT1M">1 min read</time></span><button data-close aria-label="Close"><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-x"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M18 6l-12 12" />
+  <path d="M6 6l12 12" />
+</svg></button></header>
+<div class="body"><h2 id="title-drive">NightDrive rollover tests on a single-sided ramp</h2>
+<p class="lead">Voxellica tested how an early NightDrive prototype handled a ramp under one side of the car. At an initial speed of 80 mph, the car came to rest on its roof. At 115 mph, it completed a full roll, landed on all four wheels and continued moving.</p>
+<h3>Test conditions</h3>
+<p>The tests took place on a local single-player track with only the wheels on one side of the car passing over the ramp. The table presents four of the 28 rollover trials. These four runs used the same starting position, ramp placement and 36% throttle setting. Only the initial speed varied.</p>
+<table><tr><th scope="col">Initial speed</th><th scope="col">Outcome</th></tr><tr><th scope="row">20 mph</th><td>Wheels lift and settle</td></tr><tr><th scope="row">50 mph</th><td>Comes to rest on its side</td></tr><tr><th scope="row">80 mph</th><td>Comes to rest on its roof</td></tr><tr><th scope="row">115 mph</th><td>Completes a roll and lands upright</td></tr></table>
+<h3>Vehicle reset behavior</h3>
+<p>Players retain control when the car lands back on its wheels after a roll. If the car comes to rest on its side or roof, it stays in that position until the player chooses to reset it.</p>
+<p>These results apply only to the vehicle model and conditions used in this build. They do not predict how a real vehicle would behave.</p>
+<a class="plain" href="#night">View NightDrive<svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-right"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M5 12l14 0" />
+  <path d="M13 18l6 -6" />
+  <path d="M13 6l6 6" />
+</svg></a></div></article></dialog>
+<dialog data-page="privacy" aria-labelledby="title-privacy"><article>
+<header class="bar"><span>Voxellica</span><button data-close aria-label="Close"><svg aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  class="icon icon-tabler icons-tabler-outline icon-tabler-x"
+>
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M18 6l-12 12" />
+  <path d="M6 6l12 12" />
+</svg></button></header>
+<div class="body"><h2 id="title-privacy">Privacy</h2><p>No sign-in, third-party analytics, ads or remote fonts. The theme preference stays in this browser.</p><p>Images are served from this site. The hosting provider may log request times, IP addresses and browser information.</p></div></article></dialog>
+</body></html>
